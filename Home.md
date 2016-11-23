@@ -1,0 +1,1 @@
+Welcome to the bcstatsR wiki! If you're new to R or new to surveys, this wiki might be helpful to get you started with bcstatsR and explain some additional setup.
